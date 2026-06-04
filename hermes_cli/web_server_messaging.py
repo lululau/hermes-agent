@@ -50,6 +50,15 @@ _PLATFORM_OVERRIDES: dict[str, dict[str, Any]] = {
         "description": "Generic relay adapter fronted by the Hermes Relay connector.",
         "docs_url": "", "required_env": (),
     },
+    # Local-fork plugin whose PlatformEntry doesn't declare dashboard_* metadata; the override
+    # takes precedence over plugin fields in _build_catalog_entry, so the card stays correct.
+    "wecom_stream": {
+        "name": "WeCom Stream",
+        "description": "Streaming WeCom adapter with real-time typing indicators via reply_stream.",
+        "docs_url": "https://developer.work.weixin.qq.com/document/path/99835",
+        "env_vars": ("WECOM_STREAM_BOT_ID", "WECOM_STREAM_SECRET"),
+        "required_env": ("WECOM_STREAM_BOT_ID", "WECOM_STREAM_SECRET"),
+    },
 }
 
 # Display order: well-known platforms surface first; unknown plugins fall to
