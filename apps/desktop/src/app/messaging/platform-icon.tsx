@@ -85,6 +85,8 @@ const PLATFORM_ICONS: Record<string, PlatformIconSpec> = {
   google_chat: { Icon: SiGooglechat, color: '#00AC47', kind: 'brand' },
   weixin: { Icon: SiWechat, color: '#07C160', kind: 'brand' },
   wecom: { color: '#07C160', kind: 'brand', monogram: 'W' },
+  // WeCom Stream uses the same green as WeChat/Weixin for visual consistency
+  wecom_stream: { color: '#07C160', kind: 'brand', monogram: 'WS' },
   qqbot: { Icon: SiQq, color: '#EB1923', kind: 'brand' },
   yuanbao: { Icon: SiBilibili, color: '#FB7299', kind: 'brand' },
   dingtalk: { color: '#0089FF', kind: 'brand', monogram: 'D' },

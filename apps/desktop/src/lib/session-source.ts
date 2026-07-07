@@ -105,6 +105,7 @@ export const MESSAGING_SESSION_SOURCE_IDS = [
   'google_chat',
   'weixin',
   'wecom',
+  'wecom_stream',
   'qqbot',
   'yuanbao',
   'dingtalk',
